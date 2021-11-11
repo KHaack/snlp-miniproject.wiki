@@ -1,6 +1,6 @@
 Welcome to the snlp-miniproject wiki!
 
-# steps
+# project steps
 - corpus creation (2 weeks, till 15. november)
 - corpus normalization (2 weeks, till 30. november)
 - corpus analysis (2 weeks, till 15. december)
