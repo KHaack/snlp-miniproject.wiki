@@ -8,4 +8,4 @@ Welcome to the snlp-miniproject wiki!
 - final submission (min january)
 
 # workflow
-![](https://1drv.ms/u/s!AmiDadLyy0U8g4I33ZqrHPwfiSnZDQ?e=bAgh8C)
+![Workflow](https://raw.githubusercontent.com/KHaack/snlp-miniproject/main/wiki/workflow.png)
