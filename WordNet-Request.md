@@ -3,9 +3,9 @@ antonyms:
 
 synonyms: 
 -  give me words with the same meaning
--  Anderes Wort dafür
+-  other word
 
-hyponyms: untergeordnet/Spezifizierung
+hyponyms: specification
 -  Hyponyms are words that are the specific examples of a general word, a ‘superordinate'.
 -  Give me the sub-term
 -  opposite of hypernyms
@@ -23,7 +23,7 @@ substance_holonyms: a part of
 -  What is this part of
 -  leaf -> tree -> forest
 
-substance_meronyms: übergeordneten Mengen/Verallgemeinerung
+substance_meronyms: subordinated set / generalization
 -  opposite of holonyms
 -  in der API falsch
 -  forest -> tree
